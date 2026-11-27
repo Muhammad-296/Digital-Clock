@@ -6,7 +6,7 @@
 
 An ATmega32A clock and calendar with 12/24-hour display, a matrix keypad, 16×2 LCD, and LED and buzzer feedback.
 
-[Hardware](#-hardware-requirements) · [Build and flash](#-getting-started) · [Usage](#-usage-guide) · [Technical details](#-technical-details) · [Team](#-team)
+[Hardware](#-hardware-requirements) · [Build and flash](#-getting-started) · [Usage](#-usage-guide) · [Technical details](#️-technical-details) · [Team](#-team)
 
 ## ✨ Features
 
