@@ -1,19 +1,12 @@
-# 🕐 Digital Clock with Date - ATmega32A
+<a id="-digital-clock-with-date---atmega32a"></a>
 
-<div align="center">
+# Digital Clock with Date · ATmega32A
 
-![ATmega32A](https://img.shields.io/badge/MCU-ATmega32A-blue?style=for-the-badge&logo=arduino)
-![Frequency](https://img.shields.io/badge/Clock-1MHz-green?style=for-the-badge)
-![Language](https://img.shields.io/badge/Language-C%20%2F%20Assembly-orange?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge)
+![Microcontroller firmware · ATmega32A / AVR Assembly / C](assets/repository-overview.png)
 
-**A full-featured digital clock with date tracking, implemented for the ATmega32A microcontroller**
+An ATmega32A clock and calendar with 12/24-hour display, a matrix keypad, 16×2 LCD, and LED and buzzer feedback.
 
-[Features](#-features) • [Hardware](#-hardware-requirements) • [Installation](#-installation) • [Usage](#-usage) • [Team](#-team)
-
-</div>
-
----
+[Hardware](#-hardware-requirements) · [Build and flash](#-getting-started) · [Usage](#-usage-guide) · [Technical details](#-technical-details) · [Team](#-team)
 
 ## ✨ Features
 
